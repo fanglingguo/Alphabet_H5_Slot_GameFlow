@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overscroll-behavior: none;
+}
+body {
+  font-family: 'Noto Sans TC', 'PingFang TC', system-ui, -apple-system, sans-serif;
+  background: #060912;
+  color: #e2e8f0;
+}
